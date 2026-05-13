@@ -1,0 +1,87 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #fff9df;
+    color: #263238;
+    margin: 0;
+    padding: 28px;
+}
+
+h1 {
+    text-align: center;
+    color: #2c5f8f;
+    background: #ffe680;
+    max-width: 760px;
+    margin: 0 auto 26px;
+    padding: 18px 20px;
+    border-radius: 8px;
+    border: 2px solid #f6c945;
+    box-shadow: 0 8px 20px rgba(246, 201, 69, 0.22);
+}
+
+h1::before {
+    content: "🐱 ";
+}
+
+section {
+    background: #ffffff;
+    max-width: 620px;
+    margin: 18px auto;
+    padding: 20px;
+    border-radius: 8px;
+    border: 2px solid #ffe28a;
+    box-shadow: 0 8px 18px rgba(44, 95, 143, 0.1);
+}
+
+h2 {
+    margin-top: 0;
+    color: #2c5f8f;
+    border-left: 6px solid #f6c945;
+    padding-left: 10px;
+}
+
+input,
+select,
+button {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 10px 0;
+    padding: 11px;
+    font-size: 16px;
+    border-radius: 8px;
+}
+
+input,
+select {
+    background-color: #fbfdff;
+    color: #263238;
+    border: 1px solid #b9d9ea;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #52b6d8;
+    box-shadow: 0 0 0 3px rgba(82, 182, 216, 0.18);
+}
+
+button {
+    background: #ffd75a;
+    color: #263238;
+    border: 1px solid #e7b924;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ffe680;
+}
+
+p {
+    background: #ecfbf6;
+    color: #246b5f;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 8px;
+    min-height: 20px;
+}

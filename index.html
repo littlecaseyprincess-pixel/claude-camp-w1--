@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>Python 小工具网页版</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>我的 5 个 Python 小工具网页版</h1>
+
+    <section>
+        <h2>温度转换器</h2>
+        <input id="temperature" type="number" placeholder="请输入温度">
+        <select id="temperatureType">
+            <option value="c-to-f">摄氏度 转 华氏度</option>
+            <option value="f-to-c">华氏度 转 摄氏度</option>
+        </select>
+        <button onclick="convertTemperature()">转换</button>
+        <p id="temperatureResult"></p>
+    </section>
+
+    <section>
+        <h2>个性化问候语</h2>
+        <input id="name" placeholder="请输入姓名">
+        <input id="age" type="number" placeholder="请输入年龄">
+        <button onclick="greetUser()">生成问候语</button>
+        <p id="greetingResult"></p>
+    </section>
+
+    <section>
+        <h2>小费计算器</h2>
+        <input id="mealPrice" type="number" placeholder="餐费金额">
+        <input id="tipPercent" type="number" placeholder="小费比例，例如 15">
+        <button onclick="calculateTip()">计算</button>
+        <p id="tipResult"></p>
+    </section>
+
+    <section>
+        <h2>简单密码生成器</h2>
+        <input id="passwordLength" type="number" placeholder="密码长度">
+        <button onclick="generatePassword()">生成密码</button>
+        <p id="passwordResult"></p>
+    </section>
+
+    <section>
+        <h2>BMI 计算器</h2>
+        <input id="height" type="number" step="0.01" placeholder="身高，单位米">
+        <input id="weight" type="number" placeholder="体重，单位公斤">
+        <button onclick="calculateBMI()">计算 BMI</button>
+        <p id="bmiResult"></p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
